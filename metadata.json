@@ -1,0 +1,7 @@
+{
+  "name": "AI Chat",
+  "description": "An AI chat application with a modern interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
